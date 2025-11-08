@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>음식 추천 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ 오늘 뭐 먹지?</h1>
+        
+        <div class="recommendation-section">
+            <div class="result-card" id="resultCard">
+                <div class="result-icon">🍴</div>
+                <div class="result-content">
+                    <div class="category-tag" id="categoryTag"></div>
+                    <div class="food-name" id="foodName">버튼을 눌러 추천받으세요!</div>
+                </div>
+            </div>
+            <button class="recommend-btn" id="recommendBtn">
+                <span>음식 추천받기</span>
+            </button>
+        </div>
+
+        <div class="categories-section">
+            <h2>카테고리별 음식 목록</h2>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- 카테고리들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
